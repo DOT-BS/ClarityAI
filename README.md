@@ -1,2 +1,1 @@
-# ClarityAI
-AI-Powered Internal Knowledge Assistant for ABA Clinics
+ClarityAI was inspired by a simple observation: highly skilled clinicians spend too much time answering questions whose answers already exist in organizational documentation. This project explores how generative AI can make that knowledge instantly accessible while preserving safety, consistency, and human oversight.
